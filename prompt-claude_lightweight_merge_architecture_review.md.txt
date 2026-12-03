@@ -1,0 +1,11 @@
+Read `claude_lightweight_merge_architecture_review.md` and follow its instructions.
+
+Compare the architecture you have already designed or implemented against this lightweight alternative.
+
+Challenge both approaches objectively. Identify which existing components should be kept, simplified, replaced, removed, or deferred.
+
+Justify every additional layer of complexity.
+
+My goal is the simplest reliable solution that supports simultaneous development by multiple Claude sessions and automatic sequential merging into master.
+
+Do not modify anything yet. Present your assessment and recommendation for my approval.
